@@ -1,5 +1,8 @@
-import ActualCensus
-import CensusChunkProof
+module
+public import ActualCensus
+public import CensusChunkProof
+
+@[expose] public section
 set_option maxHeartbeats 0
 section
 namespace SymconfGeneral

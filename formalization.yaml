@@ -1,6 +1,7 @@
 version: "v0.6"
 project:
   name: "OLYMPUS: deficiency-two configurations, divisor lattice and four exclusions"
+  description: "Kernel-checked divisor lattice, parity and finite norm consequences of actual deficiency-two symmetric configurations, including four unconditional exclusions; formal scope exactly the 30 listed targets."
   authors:
     - name: "John Tripodo"
       github: "jjtripodo-lgtm"
@@ -13,15 +14,31 @@ project:
 classification:
   arxiv: ["math.CO", "math.NT"]
   msc2020: ["05B30", "05B20", "05C50", "11R18"]
+sources:
+  - title: "The leave lattice of deficiency-two symmetric configurations"
+    authors: ["John Tripodo"]
+    type: paper
+    relationship: formalizes
+    note: "December 2026 manuscript; statement-level scope in alignment and RESULT_MAP.md."
+formalization:
+  language: "Lean 4"
+  toolchain: "leanprover/lean4:v4.36.0"
+  mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 status:
   scope: "Exactly 30 listed Lean declarations (not entire manuscript statements): 19 retained v4 plus 7 divisor-lattice, 2 actual parity and 2 finite norm/four-case nonexistence."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
 automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI-assisted mathematical derivation and Lean formalization"
   notes: "Primarily AI-generated; none personally checked and understood by a human. Independent AI audit is not human verification."
 review:
-  status: "Frozen version 6: fresh ordinary strict replay PASS (48/48 project modules), protected Comparator PASS (30/30 targets, six bundled kernels). Scope limited to listed declarations."
+  status: agent-reviewed
+  reviewers: []
+  notes: "Modern module port: fresh ordinary strict rebuild PASS, 51/51 files; all 30 target signatures exactly match Challenge and all axiom inventories are standard-only. Prior v6 protected pass is provenance only; new protected attempt blocked by host sandbox before dependency resolution. No modern protected acceptance claimed."
 alignment:
   statements:
     - source: "thm:stratum (3): Divisor-minimal stratum theorem"

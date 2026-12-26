@@ -1,32 +1,35 @@
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Nat.Sqrt
-import Mathlib.Data.Fintype.Pigeonhole
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.LinearAlgebra.Matrix.Diagonal
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Finset.Card
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic.Abel
-import Mathlib.LinearAlgebra.Matrix.Diagonal
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.IntervalCases
-import Symconf59.CycleOrientation
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Data.Finset.Card
+module
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Nat.Sqrt
+public import Mathlib.Data.Fintype.Pigeonhole
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.LinearAlgebra.Matrix.Diagonal
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Tactic.Abel
+public import Mathlib.LinearAlgebra.Matrix.Diagonal
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.IntervalCases
+public import Symconf59.CycleOrientation
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 
 section

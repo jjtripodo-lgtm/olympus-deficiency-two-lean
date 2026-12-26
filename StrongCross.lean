@@ -1,4 +1,7 @@
-import Solution
+module
+public import Solution
+
+@[expose] public section
 
 section
 namespace SymconfGeneral

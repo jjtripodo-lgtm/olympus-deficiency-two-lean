@@ -1,5 +1,8 @@
-import CensusCompleteness
-import ActualTransition
+module
+public import CensusCompleteness
+public import ActualTransition
+
+@[expose] public section
 set_option maxHeartbeats 2000000
 set_option linter.unusedSectionVars false
 section

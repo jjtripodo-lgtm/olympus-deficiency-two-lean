@@ -1,4 +1,7 @@
-import CensusDefs
+module
+public import CensusDefs
+
+@[expose] public section
 set_option maxRecDepth 24000
 set_option maxHeartbeats 0
 section

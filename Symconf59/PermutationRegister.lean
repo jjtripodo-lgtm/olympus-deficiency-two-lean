@@ -1,5 +1,8 @@
-import Symconf59.TraceRecurrence
-import Mathlib.GroupTheory.Perm.Basic
+module
+public import Symconf59.TraceRecurrence
+public import Mathlib.GroupTheory.Perm.Basic
+
+@[expose] public section
 
 section
 /-! Exact nonbacktracking registers from one genuine orientation of the

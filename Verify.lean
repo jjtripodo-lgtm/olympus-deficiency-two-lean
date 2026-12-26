@@ -1,4 +1,5 @@
-import FullSolution
+module
+public import FullSolution
 
 #print axioms SymconfGeneral.actual_Cstar
 #print axioms SymconfGeneral.actual_minimal_neighbour_multiple

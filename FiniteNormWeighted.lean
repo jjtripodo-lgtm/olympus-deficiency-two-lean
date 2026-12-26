@@ -1,4 +1,7 @@
-import FiniteNormRecurrence
+module
+public import FiniteNormRecurrence
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option linter.unusedSectionVars false
 section

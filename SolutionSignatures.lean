@@ -1,4 +1,5 @@
-import FullSolution
+module
+public import FullSolution
 #check SymconfGeneral.actual_Cstar
 #check SymconfGeneral.actual_minimal_neighbour_multiple
 #check SymconfGeneral.actual_cross_lcm

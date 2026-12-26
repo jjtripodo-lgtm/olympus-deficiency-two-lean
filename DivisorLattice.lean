@@ -1,4 +1,7 @@
-import Solution
+module
+public import Solution
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 section
 namespace SymconfGeneral

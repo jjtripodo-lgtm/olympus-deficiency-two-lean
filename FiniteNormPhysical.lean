@@ -1,5 +1,8 @@
-import FiniteNormCoset
-import CensusFinal
+module
+public import FiniteNormCoset
+public import CensusFinal
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option linter.unusedSectionVars false
 section

@@ -1,8 +1,11 @@
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Algebra.Group.Subgroup.Ker
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+module
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Algebra.Group.Subgroup.Ker
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option linter.unusedSectionVars false
 section

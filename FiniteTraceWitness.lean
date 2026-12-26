@@ -1,6 +1,9 @@
-import NormWitnessArithmetic
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic.Ring
+module
+public import NormWitnessArithmetic
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option maxRecDepth 20000
 section

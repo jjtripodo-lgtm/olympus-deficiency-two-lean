@@ -1,5 +1,8 @@
-import ActualCoreParity
-import StrongCross
+module
+public import ActualCoreParity
+public import StrongCross
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 section
 namespace SymconfGeneral

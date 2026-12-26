@@ -1,6 +1,9 @@
+module
 
-import CensusDefs
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import CensusDefs
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 set_option maxHeartbeats 0
 section
 open scoped BigOperators

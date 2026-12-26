@@ -1,5 +1,8 @@
-import DeterminantParity
-import ParityInversion
+module
+public import DeterminantParity
+public import ParityInversion
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 section
 namespace SymconfGeneral

@@ -1,7 +1,10 @@
-import FiniteTraceWitness
-import FiniteNormPrime
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.LinearCombination
+module
+public import FiniteTraceWitness
+public import FiniteNormPrime
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option linter.unusedSectionVars false
 section

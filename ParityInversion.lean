@@ -1,5 +1,8 @@
-import DivisorLattice
-import Mathlib.Data.Finset.Powerset
+module
+public import DivisorLattice
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 section
 namespace SymconfGeneral

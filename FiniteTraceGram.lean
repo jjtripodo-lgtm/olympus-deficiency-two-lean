@@ -1,5 +1,8 @@
-import FiniteTracePeriodic
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+public import FiniteTracePeriodic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 set_option maxHeartbeats 0
 section
 namespace SymconfGeneral.FiniteTrace

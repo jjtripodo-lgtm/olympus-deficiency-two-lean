@@ -1,6 +1,9 @@
-import Symconf59.Incidence
-import Mathlib.Combinatorics.SimpleGraph.Matching
-import Mathlib.Algebra.Group.Fin.Basic
+module
+public import Symconf59.Incidence
+public import Mathlib.Combinatorics.SimpleGraph.Matching
+public import Mathlib.Algebra.Group.Fin.Basic
+
+@[expose] public section
 
 section
 /-! Actual cycle coordinates for each connected component of any

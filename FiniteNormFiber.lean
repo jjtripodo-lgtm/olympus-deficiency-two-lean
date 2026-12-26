@@ -1,4 +1,7 @@
-import FiniteNormConic
+module
+public import FiniteNormConic
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 0
 section

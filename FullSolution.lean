@@ -1,2 +1,3 @@
-import FiniteNormPhysical
-import StrongCross
+module
+public import FiniteNormPhysical
+public import StrongCross

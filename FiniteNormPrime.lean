@@ -1,5 +1,8 @@
-import FiniteNormDiscrepancy
-import Mathlib.Data.Nat.Factorization.Basic
+module
+public import FiniteNormDiscrepancy
+public import Mathlib.Data.Nat.Factorization.Basic
+
+@[expose] public section
 set_option maxHeartbeats 0
 set_option linter.unusedSectionVars false
 section

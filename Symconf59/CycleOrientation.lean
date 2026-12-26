@@ -1,7 +1,10 @@
-import Symconf59.CycleLayout
-import Symconf59.PermutationRegister
-import Symconf59.CycleCounts
-import Mathlib.Data.ZMod.Basic
+module
+public import Symconf59.CycleLayout
+public import Symconf59.PermutationRegister
+public import Symconf59.CycleCounts
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 section
 /-! Orient each actual graph cycle, and recover exact common profile from

@@ -1,5 +1,8 @@
-import Symconf59.Cycle353
-import Mathlib.Data.Finset.Card
+module
+public import Symconf59.Cycle353
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 
 section
 /-! Literal integer incidence input and its two genuine leave matrices.

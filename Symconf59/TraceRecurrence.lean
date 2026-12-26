@@ -1,6 +1,9 @@
-import Symconf59.Incidence
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Tactic.LinearCombination
+module
+public import Symconf59.Incidence
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 section
 /-! Exact nonspectral trace transport for the original leave matrices. -/

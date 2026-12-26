@@ -1,7 +1,10 @@
-import NormWitnessArithmetic
-import Mathlib.Data.List.Range
-import Mathlib.Data.List.Chain
-import Mathlib.Tactic.NormNum
+module
+public import NormWitnessArithmetic
+public import Mathlib.Data.List.Range
+public import Mathlib.Data.List.Chain
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 set_option maxRecDepth 20000
 set_option maxHeartbeats 0
 section

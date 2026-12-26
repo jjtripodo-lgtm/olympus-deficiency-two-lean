@@ -1,6 +1,9 @@
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Tactic.Ring
+module
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 section
 /-! A lattice obstruction to a square integral Gram factorization.

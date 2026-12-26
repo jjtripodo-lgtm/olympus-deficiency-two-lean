@@ -1,5 +1,8 @@
-import FiniteTraceGram
-import ActualTransition
+module
+public import FiniteTraceGram
+public import ActualTransition
+
+@[expose] public section
 set_option maxHeartbeats 1000000
 set_option linter.unusedSectionVars false
 section

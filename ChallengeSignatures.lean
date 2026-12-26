@@ -1,4 +1,5 @@
-import Challenge
+module
+public import Challenge
 #check SymconfGeneral.actual_Cstar
 #check SymconfGeneral.actual_minimal_neighbour_multiple
 #check SymconfGeneral.actual_cross_lcm

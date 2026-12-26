@@ -1,6 +1,9 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Finset.Card
+module
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 
 section
 /-! Exact inversion of fixed-vertex divisor counts and component matching. -/

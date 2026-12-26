@@ -1,7 +1,10 @@
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic.NormNum.Prime
-import Mathlib.Data.Int.Basic
-import Mathlib.Algebra.BigOperators.Group.List.Basic
+module
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Data.Int.Basic
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+
+@[expose] public section
 set_option maxRecDepth 4000
 set_option maxHeartbeats 0
 section

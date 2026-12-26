@@ -1,9 +1,12 @@
-import CensusWitnessBridge
-import CensusCheck15
-import CensusCheck18
-import CensusCheck24
-import CensusCheck34
-import CensusReverse
+module
+public import CensusWitnessBridge
+public import CensusCheck15
+public import CensusCheck18
+public import CensusCheck24
+public import CensusCheck34
+public import CensusReverse
+
+@[expose] public section
 set_option maxHeartbeats 0
 section
 namespace SymconfGeneral

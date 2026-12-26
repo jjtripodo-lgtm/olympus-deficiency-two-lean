@@ -1,8 +1,11 @@
-import DivisorLattice
-import Mathlib.GroupTheory.Perm.Cycle.Basic
-import Mathlib.LinearAlgebra.Matrix.SchurComplement
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.Analysis.Real.Sqrt
+module
+public import DivisorLattice
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
+public import Mathlib.LinearAlgebra.Matrix.SchurComplement
+public import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 section
 namespace SymconfGeneral

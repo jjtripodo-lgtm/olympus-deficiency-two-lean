@@ -1,29 +1,32 @@
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import Mathlib.Data.Nat.Sqrt
-import Mathlib.Data.Fintype.Pigeonhole
-import Mathlib.Tactic.Linarith
-import Mathlib.LinearAlgebra.Matrix.Diagonal
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Finset.Card
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.IntervalCases
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Tactic.NormNum.Prime
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.Card
-import Mathlib.Combinatorics.SimpleGraph.Matching
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.GroupTheory.Perm.Basic
-import Mathlib.Data.Finset.Powerset
+module
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Data.Nat.Sqrt
+public import Mathlib.Data.Fintype.Pigeonhole
+public import Mathlib.Tactic.Linarith
+public import Mathlib.LinearAlgebra.Matrix.Diagonal
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.IntervalCases
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Algebra.Group.Fin.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Combinatorics.SimpleGraph.Matching
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.GroupTheory.Perm.Basic
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 set_option linter.unusedSectionVars false
 
 section

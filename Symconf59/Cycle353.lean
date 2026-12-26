@@ -1,9 +1,12 @@
-import Symconf59.GramObstruction
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Tactic.NormNum.Prime
-import Mathlib.Tactic.LinearCombination
+module
+public import Symconf59.GramObstruction
+public import Mathlib.Algebra.Group.Fin.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 section
 /-! Exact no-Gram certificate for the literal wrapped 59-cycle. -/
