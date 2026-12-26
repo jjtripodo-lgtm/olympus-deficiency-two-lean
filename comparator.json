@@ -31,7 +31,13 @@
     "SymconfGeneral.actual_principal_cumulative_parity",
     "SymconfGeneral.actual_full_parity_inversion",
     "SymconfGeneral.FiniteTrace.actual_trace_norm_even",
-    "SymconfGeneral.FiniteTrace.actual_four_case_exclusion"
+    "SymconfGeneral.FiniteTrace.actual_four_case_exclusion",
+    "Symconf59.component_chart_exists",
+    "SymconfGeneral.row_gram_sum",
+    "SymconfGeneral.rowLeave_binary",
+    "SymconfGeneral.binary_leave_graph_two_regular",
+    "SymconfGeneral.Incidence.transpose",
+    "Symconf59.CycleLayout.move._proof_2"
   ],
   "definition_names": [],
   "permitted_axioms": [

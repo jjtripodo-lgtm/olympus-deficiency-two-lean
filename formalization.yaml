@@ -1,7 +1,7 @@
-version: "v0.6"
+version: "v0.8"
 project:
   name: "OLYMPUS: deficiency-two configurations, divisor lattice and four exclusions"
-  description: "Kernel-checked divisor lattice, parity and finite norm consequences of actual deficiency-two symmetric configurations, including four unconditional exclusions; formal scope exactly the 30 listed targets."
+  description: "Kernel-checked divisor lattice, parity and finite norm consequences of actual deficiency-two symmetric configurations, including four unconditional exclusions; formal manuscript scope exactly the 30 mapped targets, plus six explicitly checked helper proof obligations."
   authors:
     - name: "John Tripodo"
       github: "jjtripodo-lgtm"
@@ -25,7 +25,7 @@ formalization:
   toolchain: "leanprover/lean4:v4.36.0"
   mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 status:
-  scope: "Exactly 30 listed Lean declarations (not entire manuscript statements): 19 retained v4 plus 7 divisor-lattice, 2 actual parity and 2 finite norm/four-case nonexistence."
+  scope: "Exactly 30 mapped manuscript declarations (not entire manuscript statements), plus six auxiliary proof obligations in comparator.json: 19 retained v4 plus 7 divisor-lattice, 2 actual parity and 2 finite norm/four-case nonexistence."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -38,7 +38,7 @@ automation:
 review:
   status: agent-reviewed
   reviewers: []
-  notes: "Modern module port: fresh ordinary strict rebuild PASS, 51/51 files; all 30 target signatures exactly match Challenge and all axiom inventories are standard-only. Prior v6 protected pass is provenance only; new protected attempt blocked by host sandbox before dependency resolution. No modern protected acceptance claimed."
+  notes: "Modern module port: fresh ordinary strict rebuild PASS, 51/51 files; all 30 target signatures exactly match Challenge and all axiom inventories are standard-only. Prior v6 protected pass is provenance only. Palomar built v7 successfully but comparator rejected a proof-term mismatch for a duplicated helper; v8 adds six checked same-type helper theorems as proof targets. The actual Lean 4.36 comparison and axiom diagnostic passed 36 targets on canonical challenge and solution exports. Protected v8 acceptance is pending."
 alignment:
   statements:
     - source: "thm:stratum (3): Divisor-minimal stratum theorem"

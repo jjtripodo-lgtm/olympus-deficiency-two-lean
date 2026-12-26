@@ -1,6 +1,6 @@
 # Paper-to-Lean result mapping
 
-The table maps the 30 protected Comparator targets. A row is an exact formal declaration, not a guarantee of the entire corresponding manuscript theorem. See the scope column. The main paper has 27 statements; separate order-135 supplement retains Theorem 27 and is not formalized here.
+The table maps the original 30 manuscript Comparator targets (v6 protected pass; modern v8 protected run pending). Six additional checked helper proof targets are listed in VERIFICATION.md and are not new manuscript claims. A row is an exact formal declaration, not a guarantee of the entire corresponding manuscript theorem. See the scope column. The main paper has 27 statements; separate order-135 supplement retains Theorem 27 and is not formalized here.
 
 | paper label / number | Lean declaration | exact scope | status |
 |---|---|---|---|
