@@ -1,0 +1,138 @@
+name = "symconf_olympus_v5"
+version = "0.5.0"
+defaultTargets = ["FullSolution", "Verify"]
+moreLeanArgs = ["--trust=0", "-DwarningAsError=true", "-j1"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Symconf59"
+roots = ["Symconf59"]
+globs = ["Symconf59.+"]
+
+[[lean_lib]]
+name = "NormWitnessArithmetic"
+
+[[lean_lib]]
+name = "FiniteTraceWitness"
+
+[[lean_lib]]
+name = "FiniteNormDiscrepancy"
+
+[[lean_lib]]
+name = "FiniteNormPrime"
+
+[[lean_lib]]
+name = "FiniteTracePeriodic"
+
+[[lean_lib]]
+name = "FiniteTraceGram"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "DivisorLattice"
+
+[[lean_lib]]
+name = "DeterminantParity"
+
+[[lean_lib]]
+name = "ParityInversion"
+
+[[lean_lib]]
+name = "ActualCoreParity"
+
+[[lean_lib]]
+name = "StrongCross"
+
+[[lean_lib]]
+name = "ActualTransition"
+
+[[lean_lib]]
+name = "FiniteTraceWave"
+
+[[lean_lib]]
+name = "FiniteTraceMatrix"
+
+[[lean_lib]]
+name = "FiniteNormResidue"
+
+[[lean_lib]]
+name = "FiniteNormConic"
+
+[[lean_lib]]
+name = "FiniteNormFiber"
+
+[[lean_lib]]
+name = "FiniteNormLift"
+
+[[lean_lib]]
+name = "FiniteNormUnit"
+
+[[lean_lib]]
+name = "FiniteNormSplit"
+
+[[lean_lib]]
+name = "FiniteNormScale"
+
+[[lean_lib]]
+name = "FiniteNormRecurrence"
+
+[[lean_lib]]
+name = "FiniteNormWeighted"
+
+[[lean_lib]]
+name = "FiniteNormProduct"
+
+[[lean_lib]]
+name = "FiniteNormCoset"
+
+[[lean_lib]]
+name = "CensusDefs"
+
+[[lean_lib]]
+name = "CensusCompleteness"
+
+[[lean_lib]]
+name = "ActualCensus"
+
+[[lean_lib]]
+name = "CensusChunkProof"
+
+[[lean_lib]]
+name = "CensusWitnessBridge"
+
+[[lean_lib]]
+name = "CensusCheck15"
+
+[[lean_lib]]
+name = "CensusCheck18"
+
+[[lean_lib]]
+name = "CensusCheck24"
+
+[[lean_lib]]
+name = "CensusCheck34"
+
+[[lean_lib]]
+name = "CensusReverse"
+
+[[lean_lib]]
+name = "CensusFinal"
+
+[[lean_lib]]
+name = "FiniteNormPhysical"
+
+[[lean_lib]]
+name = "FullSolution"
+
+[[lean_lib]]
+name = "Verify"
+
+[[lean_lib]]
+name = "Challenge"
+moreLeanArgs = ["-DwarningAsError=false"]

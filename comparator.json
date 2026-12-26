@@ -1,0 +1,42 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FullSolution",
+  "theorem_names": [
+    "SymconfGeneral.actual_Cstar",
+    "SymconfGeneral.actual_minimal_neighbour_multiple",
+    "SymconfGeneral.actual_cross_lcm",
+    "SymconfGeneral.actual_cross_capacity",
+    "SymconfGeneral.actual_minimal_length_divisor",
+    "SymconfGeneral.actual_minimal_length_divides_norm",
+    "SymconfGeneral.actual_minimal_divisor_residue",
+    "SymconfGeneral.actual_minimal_not_eleven_sq",
+    "SymconfGeneral.actual_forbidden_primePower",
+    "SymconfGeneral.actual_eleven_power_requires_eleven",
+    "SymconfGeneral.component_degree_rotate",
+    "SymconfGeneral.actual_component_cross_card",
+    "SymconfGeneral.actual_component_cross_cycles",
+    "SymconfGeneral.outside_component_unique",
+    "SymconfGeneral.normalized_budget",
+    "SymconfGeneral.actual_normalized_capacity",
+    "SymconfGeneral.original_match_cycle_components",
+    "SymconfGeneral.points_multiplicity",
+    "SymconfGeneral.eligible_cardinality",
+    "SymconfGeneral.actual_core_incidence",
+    "SymconfGeneral.actual_lengths_lcm",
+    "SymconfGeneral.actual_strict_core_nesting",
+    "SymconfGeneral.actual_core_is_principal",
+    "SymconfGeneral.actual_lengths_maximum_eq_lcm",
+    "SymconfGeneral.pointsDividing_gcd",
+    "SymconfGeneral.actual_core_join",
+    "SymconfGeneral.actual_principal_cumulative_parity",
+    "SymconfGeneral.actual_full_parity_inversion",
+    "SymconfGeneral.FiniteTrace.actual_trace_norm_even",
+    "SymconfGeneral.FiniteTrace.actual_four_case_exclusion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

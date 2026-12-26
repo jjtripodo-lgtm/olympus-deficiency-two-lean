@@ -1,0 +1,32 @@
+import FullSolution
+
+#print axioms SymconfGeneral.actual_Cstar
+#print axioms SymconfGeneral.actual_minimal_neighbour_multiple
+#print axioms SymconfGeneral.actual_cross_lcm
+#print axioms SymconfGeneral.actual_cross_capacity
+#print axioms SymconfGeneral.actual_minimal_length_divisor
+#print axioms SymconfGeneral.actual_minimal_length_divides_norm
+#print axioms SymconfGeneral.actual_minimal_divisor_residue
+#print axioms SymconfGeneral.actual_minimal_not_eleven_sq
+#print axioms SymconfGeneral.actual_forbidden_primePower
+#print axioms SymconfGeneral.actual_eleven_power_requires_eleven
+#print axioms SymconfGeneral.component_degree_rotate
+#print axioms SymconfGeneral.actual_component_cross_card
+#print axioms SymconfGeneral.actual_component_cross_cycles
+#print axioms SymconfGeneral.outside_component_unique
+#print axioms SymconfGeneral.normalized_budget
+#print axioms SymconfGeneral.actual_normalized_capacity
+#print axioms SymconfGeneral.original_match_cycle_components
+#print axioms SymconfGeneral.points_multiplicity
+#print axioms SymconfGeneral.eligible_cardinality
+#print axioms SymconfGeneral.actual_core_incidence
+#print axioms SymconfGeneral.actual_lengths_lcm
+#print axioms SymconfGeneral.actual_strict_core_nesting
+#print axioms SymconfGeneral.actual_core_is_principal
+#print axioms SymconfGeneral.actual_lengths_maximum_eq_lcm
+#print axioms SymconfGeneral.pointsDividing_gcd
+#print axioms SymconfGeneral.actual_core_join
+#print axioms SymconfGeneral.actual_principal_cumulative_parity
+#print axioms SymconfGeneral.actual_full_parity_inversion
+#print axioms SymconfGeneral.FiniteTrace.actual_trace_norm_even
+#print axioms SymconfGeneral.FiniteTrace.actual_four_case_exclusion

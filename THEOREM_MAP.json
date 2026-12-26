@@ -1,0 +1,245 @@
+[
+  {
+    "name": "SymconfGeneral.actual_Cstar",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Divisor-minimal stratum theorem"
+  },
+  {
+    "name": "SymconfGeneral.actual_minimal_neighbour_multiple",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Supporting exterior-cycle multiple"
+  },
+  {
+    "name": "SymconfGeneral.actual_cross_lcm",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:crossstratum",
+    "manuscript_number": "4",
+    "scope": "Cross-stratum LCM"
+  },
+  {
+    "name": "SymconfGeneral.actual_cross_capacity",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:crossstratum",
+    "manuscript_number": "4",
+    "scope": "Aggregate cross-stratum bound"
+  },
+  {
+    "name": "SymconfGeneral.actual_minimal_length_divisor",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Divisibility/residue preparation"
+  },
+  {
+    "name": "SymconfGeneral.actual_minimal_length_divides_norm",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Divisibility of literal stratum size t(t−1)+3"
+  },
+  {
+    "name": "SymconfGeneral.actual_minimal_divisor_residue",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Residue restriction",
+    "scope_limit": "Positive divisors of a, not all divisors of a*n_a (written Corollary 6 broader)."
+  },
+  {
+    "name": "SymconfGeneral.actual_minimal_not_eleven_sq",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Excluded square of eleven"
+  },
+  {
+    "name": "SymconfGeneral.actual_forbidden_primePower",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Forbidden prime powers"
+  },
+  {
+    "name": "SymconfGeneral.actual_eleven_power_requires_eleven",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "cor:11",
+    "manuscript_number": "6",
+    "scope": "Literal eleven cycle"
+  },
+  {
+    "name": "SymconfGeneral.component_degree_rotate",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "lem:block",
+    "manuscript_number": "1",
+    "scope": "Supporting block margin rotation"
+  },
+  {
+    "name": "SymconfGeneral.actual_component_cross_card",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:crossstratum",
+    "manuscript_number": "4",
+    "scope": "Actual pair cross cardinality"
+  },
+  {
+    "name": "SymconfGeneral.actual_component_cross_cycles",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:crossstratum",
+    "manuscript_number": "4",
+    "scope": "Literal opposite cycle match"
+  },
+  {
+    "name": "SymconfGeneral.outside_component_unique",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "lem:block",
+    "manuscript_number": "1",
+    "scope": "Single exterior cycle neighbor; also supports Thm 4"
+  },
+  {
+    "name": "SymconfGeneral.normalized_budget",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Normalized exterior resource inequality"
+  },
+  {
+    "name": "SymconfGeneral.actual_normalized_capacity",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Literal exterior budget"
+  },
+  {
+    "name": "SymconfGeneral.original_match_cycle_components",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "sec:leave",
+    "manuscript_number": "2 (section)",
+    "scope": "Integer trace common leave lengths, preceding Lemma 1"
+  },
+  {
+    "name": "SymconfGeneral.points_multiplicity",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Exact multiplicity cardinality"
+  },
+  {
+    "name": "SymconfGeneral.eligible_cardinality",
+    "manuscript_scope": "Retained frozen v4 original incidence structural/residue target (unchanged theorem name and statement).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:stratum",
+    "manuscript_number": "3",
+    "scope": "Exact exterior eligible cardinality"
+  },
+  {
+    "name": "SymconfGeneral.actual_core_incidence",
+    "manuscript_scope": "General divisor-lattice theorem: actual nonempty divisor-selected incidence subconfiguration and degree gap.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Literal incidence and quadratic degree gap",
+    "scope_limit": "Core incidence, size, degree bound; leaves exactly selected cycles is written-only."
+  },
+  {
+    "name": "SymconfGeneral.actual_lengths_lcm",
+    "manuscript_scope": "General divisor-lattice theorem: LCM closure of actual cycle lengths.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "LCM closure"
+  },
+  {
+    "name": "SymconfGeneral.actual_strict_core_nesting",
+    "manuscript_scope": "General divisor-lattice theorem: strict degree nesting and quadratic growth.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Strict degree nesting"
+  },
+  {
+    "name": "SymconfGeneral.actual_core_is_principal",
+    "manuscript_scope": "General divisor-lattice theorem: every nonempty divisor-selected ideal is principal.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Principal ideal after selecting any divisor"
+  },
+  {
+    "name": "SymconfGeneral.actual_lengths_maximum_eq_lcm",
+    "manuscript_scope": "General divisor-lattice theorem: the literal maximum equals the LCM of all lengths.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Actual maximum equals global LCM"
+  },
+  {
+    "name": "SymconfGeneral.pointsDividing_gcd",
+    "manuscript_scope": "Divisor-lattice theorem: exact meet (including empty).",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Exact meet of divisor ideals"
+  },
+  {
+    "name": "SymconfGeneral.actual_core_join",
+    "manuscript_scope": "Divisor-lattice theorem: exact join for present periods.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:ideal",
+    "manuscript_number": "7",
+    "scope": "Exact join of divisor ideals"
+  },
+  {
+    "name": "SymconfGeneral.actual_principal_cumulative_parity",
+    "manuscript_scope": "Actual determinant parity theorem: cumulative parity and exceptional six sector.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:parity-lattice",
+    "manuscript_number": "17",
+    "scope": "Actual cumulative parity with exceptional six"
+  },
+  {
+    "name": "SymconfGeneral.actual_full_parity_inversion",
+    "manuscript_scope": "Actual parity/Möbius inversion theorem: full divisor-poset parity identity.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:parity-lattice",
+    "manuscript_number": "17",
+    "scope": "Actual full parity inversion"
+  },
+  {
+    "name": "SymconfGeneral.FiniteTrace.actual_trace_norm_even",
+    "manuscript_scope": "Finite norm necessity for all ten literal certified inert-prime witnesses in four-order application, via actual finite trace sector.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:norm",
+    "manuscript_number": "14 (finite specialization); Appendix F",
+    "scope": "Inert local test for the ten exact certified recurrence contexts only, not the full general cyclotomic theorem",
+    "scope_limit": "Finite witness validity hypotheses; discharged in unconditional four-case theorem. Not general norm theorem."
+  },
+  {
+    "name": "SymconfGeneral.FiniteTrace.actual_four_case_exclusion",
+    "manuscript_scope": "Four new nonexistence exclusions: 213_15, 309_18, 555_24, 1125_34; unconditional original incidence, no proposed hPhysical premise.",
+    "status": "Frozen v6: fresh direct strict replay PASS; protected Comparator PASS (30/30, six bundled kernels)",
+    "manuscript_label": "thm:fourcases",
+    "manuscript_number": "28",
+    "scope": "Unconditional four nonexistence statements"
+  }
+]
